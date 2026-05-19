@@ -1,7 +1,7 @@
-## Hi there 👋
+
 # Hi, I'm Ángel 👋
 
-**NetSuite Developer · UI Designer · Mexico City 🇲🇽**
+**NetSuite Developer · UI Designer · SLP 🇲🇽**
 
 ![SuiteScript](https://img.shields.io/badge/SuiteScript-2.x-blue)
 ![SuiteQL](https://img.shields.io/badge/SuiteQL-green)
@@ -45,8 +45,8 @@ Most of my work lives in private repos (internal business systems), but the patt
 
 ## Contact
 
-- 📍 Mexico City, Mexico
-- 🐙 GitHub: @tu-usuario
+- 📍 San Luis Potosí, Mexico
+- 🐙 GitHub: @AngelRdzCvk
 
 ---
 
